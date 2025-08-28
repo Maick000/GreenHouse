@@ -1,0 +1,60 @@
+{% extends 'layouts/base.html' %}
+{% block content %}
+<main>
+    <div class="contenido">
+
+        <div class="container">
+            <h1 id="title">Historial de Lecturas</h1>
+            <h2 class="subtitle">Temperatura</h2>
+        </div>
+        
+        <div class="container mt-5">
+            <div class="row  row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                {% for item in temp_list %}
+                <div class="col">
+                    <div id="lectures" class="card text-center">
+                        <div id="lectures-f" class="card-body">
+                            <div>
+                                <!--<p class="card-title">{{ item.field }}</p>-->
+                                <p class="card-title">Temperatura</p>
+                                <p>{{ item.time }}</p>
+                                <ion-icon id="icons" name="thermometer-outline"></ion-icon>
+                                <p>{{ item.value }}</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+
+        <div class="container">
+            <h2 class="subtitle mt-5">Humedad</h2>
+        </div>
+        
+        <div class="container mt-5">
+            <div class="row  row-cols-1 row-cols-md-2 row-cols-lg-3 g-4">
+                {% for item in hum_list %}
+                <div class="col">
+                    <div id="lectures" class="card text-center">
+                        <div id="lectures-f" class="card-body">
+                            <div>
+                                <!--<p class="card-title">{{ item.field }}</p>-->
+                                <p class="card-title">Humedad</p>
+                                <p>{{ item.time }}</p>
+                                <ion-icon id="icons" name="water-outline"></ion-icon>
+                                <p>{{ item.value }}</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                {% endfor %}
+            </div>
+        </div>
+
+    </div>
+</main>
+
+
+
+{% endblock %}

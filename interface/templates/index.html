@@ -1,0 +1,77 @@
+{% extends 'layouts/base.html' %}
+{% block content %}
+{% load static %}
+
+<main>
+     
+<div class="container mt-5 contenido">
+            
+    <div class="row mb-4">
+        <div class="col">
+            <div id ="lectures" class="card text-center">
+                <div id="lectures-f" class="card-body">
+                    <div><h5 class="card-title">Temperatura</h5>
+                        <p class="card-text"><span id="temp">{{ temp_now }}</span></p>
+                    </div>
+                    <div><ion-icon id="icons" name="thermometer-outline" ></ion-icon>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="col">
+            <div id ="lectures" class="card text-center">
+                <div id="lectures-f" class="card-body">
+                    <div><h5 class="card-title">Humedad</h5>
+                        <p class="card-text"><span id="hum">{{ hum_now }}</span></p>
+                    </div>
+                    <div><ion-icon id="icons" name="water-outline"></ion-icon>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="row">
+        <div class="col-md-9">
+            <div id="card-chart" class="card">
+                <div class="card-body">
+                    <div class="chart">
+                        <canvas id="myChart" ></canvas>
+                      </div>
+                </div>
+            </div>
+        </div>
+        <div class="col-md-3">
+            <div class="row mb-4">
+                <div class="col-md-12">
+                    <div id = "card-donut" class="card">
+                        <div class="card-body">
+                            <canvas id="myChart1" width="50" height="50"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row mb-4">
+                <div class="col-md-12">
+                    <div id = "card-donut" class="card">
+                        <div class="card-body">
+                            <canvas id="myChart2" width="50" height="50"></canvas>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+        </div>
+    </div>
+</div>
+
+
+</main>
+
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+<script>
+ var index = "{% url 'index' %}";
+</script>
+<script src="{% static 'js/update.js' %}"></script>
+
+{% endblock %}

@@ -1,0 +1,46 @@
+main{
+    margin-top: 15dvh; 
+}
+
+#icons {
+    margin-top: 6px;
+    font-size: 52px;
+    color: rgb(229, 225, 243);
+}
+
+#lectures{
+    display: flex;
+    box-shadow: 0 0 10px rgb(116, 82, 227);
+    border-radius: 1rem;
+    background-color: rgba(157, 133, 198, 0.364);
+    border: none;
+    color: rgb(206, 199, 231);
+}
+
+#graph{
+    margin-top: 5dvh;
+}
+
+#card-chart{
+    /*background-color:rgb(20, 3, 49);*/
+    background-color: rgba(21, 9, 67, 0.556);
+    /*border-color: rgb(255, 255, 255);*/
+    border-radius: 1rem;
+    box-shadow: 0 0 10px rgba(50, 35, 97, 0.779);
+}
+
+#card-donut{
+    width: 100%; 
+    text-align: center;
+    padding: 10px;
+    margin-bottom: 20px;
+    border: none; /* Elimina el borde si no es necesario */
+    background-color: rgba(157, 133, 198, 0.364);
+    box-shadow: 0 0 10px rgb(116, 82, 227);
+}
+
+@media (max-width: 992px) {
+    #lectures-f{
+        display: flex;
+    }
+}
